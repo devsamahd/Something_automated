@@ -1,0 +1,86 @@
+{
+  "url": "https://audit.atlascapture.io/human-verifier",
+  "buttons": [
+    {
+      "i": 0,
+      "text": "AA\nAbdulsamad Abdulsalam\ndevsamahd@gmail.com"
+    },
+    {
+      "i": 1,
+      "text": "Toggle Sidebar"
+    },
+    {
+      "i": 2,
+      "text": "Toggle Sidebar"
+    },
+    {
+      "i": 3,
+      "text": ""
+    },
+    {
+      "i": 4,
+      "text": "What changed?"
+    },
+    {
+      "i": 5,
+      "text": "Pause segment"
+    },
+    {
+      "i": 6,
+      "text": "Restart segment"
+    },
+    {
+      "i": 7,
+      "text": "0.25x"
+    },
+    {
+      "i": 8,
+      "text": "0.5x"
+    },
+    {
+      "i": 9,
+      "text": "0.75x"
+    },
+    {
+      "i": 10,
+      "text": "👍"
+    },
+    {
+      "i": 11,
+      "text": "👎"
+    },
+    {
+      "i": 12,
+      "text": "👍"
+    },
+    {
+      "i": 13,
+      "text": "👎"
+    },
+    {
+      "i": 14,
+      "text": "Yes"
+    },
+    {
+      "i": 15,
+      "text": "No"
+    },
+    {
+      "i": 16,
+      "text": "Clear segment decisions"
+    },
+    {
+      "i": 17,
+      "text": "Submit and continue →"
+    }
+  ],
+  "videos": [
+    {
+      "i": 0,
+      "duration": 103.566667,
+      "currentTime": 47.970341,
+      "src": "https://data.d4c34c391ad9a7ec3fa69a4612316349.r2.cloudflarestorage.com/episodes/68c9b90d5bfe618385ef5822/previews/audit-labeler-480p30-v1/0a6fbda30c218129ad830de135c343b0181660ca3f532052d0c56a6642e1ad7d.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=89638c63ecfc74162fce103cd15df738%2F20260821%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20260821T075345Z&X-Amz-Expires=86400&X-Amz-Signature=6080f3842bdae3795680965b1e2982d285c7b6b979bb432d8314b43c473694fd&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+    }
+  ],
+  "text": "Atlas Capture\nLabels\nNavigation\nDashboard\nTraining\nHuman Verifier\nReferrals\nPayments\nFeedback\nDisputes\nMy Feedback\nSettings\nAA\nAbdulsamad Abdulsalam\ndevsamahd@gmail.com\nToggle Sidebar\nWhat changed?\nHuman Verifier\n\nQuality strikes\n\n0/5\n\nLabeled All-time\n\n126\n\nLabeled Today\n\n113\n\nLabeled This Session\n\n0\n\nDaily Goal\n\n1,640\n\n0.25x\n0.5x\n0.75x\n0:00.391\n0:01.865\nVerify what the hands are doing\n\nLook at each description and confirm whether the hands actually do it\n\nIF WRONG, TELL US WHY\n\nEpisode ID: 68c9b90d5bfe618385ef5822\n\nClause 1\n1\n\nhold yellow flowers with left hand\n\n👍\n👎\nClause 2\n2\n\ntrim yellow flowers with scissors in left hand\n\n👍\n👎\nMissing important action\n\nIs any important action missing?\n\nYes\nNo\nClear segment decisions\nSubmit and continue →"
+}

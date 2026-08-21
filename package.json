@@ -1,0 +1,21 @@
+{
+  "name": "atlas-verifier-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "inspect": "tsx src/inspect.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^5.20.0",
+    "playwright": "^1.55.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
